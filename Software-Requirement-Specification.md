@@ -1,20 +1,22 @@
 # 1 Product Scope
-## 1.1 Purpose
-
-
 Our system is a Class Venue Allocation (CVA) that allows for Venues to be allocated for bookings and managed. A booking includes a course that will be taught the following year at the university, the diagonal, times, course type and class size. These bookings are submitted by lecturers or school administrators to the CVA. The various bookings that are submitted will then be allocated venues by PIMD utilising the CVA when the deadline has been reached.
 
 The CVA will be a web-application and therefore should run on any supported web browser that has an online access. The database will store details about the courses, venues, bookings, as well as the allocation of a booking's details. Not only will the CVA allocate venues for the courses but will also
 
 The benefits of the CVA are the following:
--
--
--
--
+* A
+* A
+* A
+* A
+
+## 1.1 Purpose
+The purpose of the project is to deliver quality software that will allow users to be able to log bookings. The software will then generate the allotted venue to accommodate the class on the behest of PIMD. The main goal is to provide quality software that is relevant and provides an accurate solution to accommodate the classes and the development towards a timetable/schedule. 
 
 ## 1.2 Product Overview
+Our product is a software product that will allow a user to log a booking for a class with the relevant class size. Thereafter at a set date PIMD will be able to let the system generate the allocation of venues to classes that have been booked. The product is used to target the current PIMD Admins, Lecturers, Course Coordinators and School Administrators. The product will maintain an ease-of-use interface to allow for scalability and traversal. 
 
 ## 1.3 Product Function
+
 
 ## 1.4 User Classes and Characteristics
 
