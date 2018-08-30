@@ -1,5 +1,4 @@
 # 1 Product Scope
-
 ## 1.1 Purpose
 
 
@@ -29,3 +28,53 @@ The benefits of the CVA are the following:
 ## 1.5 Operating Environment
 
 ## 1.6 Assumptions and Dependencies
+
+***
+
+# 2 Intended User and User Goals
+## 2.1 Key High Level Goals and Problems
+
+## 2.2 User Level Goals
+
+## 2.3 Environment
+
+Either at home, work, or anywhere with online access.
+
+***
+
+# 3 Constraints
+## 3.1 Legal Issues
+
+## 3.2 Implementation and Software
+
+## 3.3 Hardware
+
+***
+
+# 4 Pricing and Implementation Costs
+
+***
+
+# 5 Quality
+## 5.1 Correctness
+
+## 5.2 Reliability and Efficiency
+
+## 5.3 Integrity
+
+## 5.4 Usability and Portability
+
+## 5.5 Maintainability, Flexibility and Reusability
+
+## 5.6 Testability
+
+***
+
+# 6 External Interface Requirements
+## 6.1 User Interfaces
+
+## 6.2 Hardware Interfaces
+
+## 6.3 Software Interfaces
+
+***
