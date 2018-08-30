@@ -19,6 +19,7 @@ Our product is a software product that will allow a user to log a booking for a 
 
 
 ## 1.4 User Classes and Characteristics
+Our user class will be Lecturers, Course Coordinators, School Administrators and PIMD. PIMD will be the Super user and be the main focus as they are the major stakeholder.
 
 ## 1.5 Operating Environment
 
