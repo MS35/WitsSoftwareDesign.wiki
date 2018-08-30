@@ -1,5 +1,3 @@
-# Welcome to the CVA wiki!
-
 ## What is CVA?
 
 In a nutshell, CVA is a Class to Venue Allocation web based service. 
