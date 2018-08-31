@@ -46,6 +46,8 @@ Either at home, work, or anywhere with online access.
 ## 3.2 Implementation and Software
 
 ## 3.3 Hardware
+Since our system is an online web-application, it is constrained by the response time and
+performance of the server and internet connection.
 
 ***
 
