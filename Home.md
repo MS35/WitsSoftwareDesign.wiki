@@ -10,4 +10,4 @@ Welcome to the WitsSoftwareDesign Wiki!
 
 ## What is Alpha Curr?
 Well Alpha Curr is a group of developers working on a CVA(class venue allocation) web based service primarily aimed at sorting out general venue allocation problems. 
-Links to more information here [CVA](https://github.com/MS35/WitsSoftwareDesign/wiki/Class-to-Venue-Allocation-(CVA)),[doc](https://github.com/MS35/WitsSoftwareDesign/wiki/Software-Requirement-Specification)
+Links to more information here [CVA](https://github.com/MS35/WitsSoftwareDesign/wiki/Class-to-Venue-Allocation-(CVA)), [DOC](https://github.com/MS35/WitsSoftwareDesign/wiki/Software-Requirement-Specification).
