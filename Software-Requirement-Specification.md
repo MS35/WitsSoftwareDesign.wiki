@@ -4,7 +4,7 @@ Our system is a Class Venue Allocation (CVA) that allows for Venues to be alloca
 The CVA will be a web-application and therefore should run on any supported web browser that has an online access. The database will store details about the courses, venues, bookings, as well as the allocation of a booking's details. Not only will the CVA allocate venues for the courses but will also
 
 The benefits of the CVA are the following:
-* A
+* Automation of a systematic process.
 * A
 * A
 * A
