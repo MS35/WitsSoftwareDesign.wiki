@@ -43,7 +43,7 @@ Either at home, work, or anywhere with online access.
 
 ## 3.2 Implementation and Software
 The software architecture that we decided to use for our system is the Layered architecture. A [Layered architecture](https://en.wikipedia.org/wiki/Multitier_architecture) also known as multitier architecture (often referred to as n-tier architecture) or multilayered architecture is a client–server architecture in which presentation, application processing, and data management functions are physically separated. The most widespread use of multitier architecture is the three-tier architecture. In terms of application we decided to implement our system using the languages JQuery, Javascript, MySQL, PHP, Bootstrap and we will be using Python for the optimization of venue allocation. The diagram below is the Architectural diagram of the Layered Architecture that we are using 
-![WitsArchitecture (7).png](https://github.com/MS35/WitsSoftwareDesign/tree/doc/WitsSoftwareDesign-doc)
+![WitsArchitecture (7).png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/WitsArchitecture%20(7).png)
 
 ***
 
