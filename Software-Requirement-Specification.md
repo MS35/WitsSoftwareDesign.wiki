@@ -5,9 +5,7 @@ The CVA will be a web-application and therefore should run on any supported web 
 
 The benefits of the CVA are the following:
 * Automation of a systematic process.
-* A
-* A
-* A
+* Optimal allocation of venues
 
 ## 1.1 Purpose
 The purpose of the project is to deliver quality software that will allow users to be able to log bookings. The software will then generate the allotted venue to accommodate the class on the behest of PIMD. The main goal is to provide quality software that is relevant and provides an accurate solution to accommodate the classes and the development towards a timetable/schedule. 
@@ -44,6 +42,7 @@ Either at home, work, or anywhere with online access.
 ## 3.1 Legal Issues
 
 ## 3.2 Implementation and Software
+The software architecture that we decided to use for our system is the Layered architecture. 
 
 ## 3.3 Hardware
 Since our system is an online web-application, it is constrained by the response time and
