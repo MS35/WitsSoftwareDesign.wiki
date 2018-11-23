@@ -14,7 +14,7 @@ The purpose of the project is to deliver quality software that will allow users 
 Our product is a software product that will allow a user to log a booking for a class with the relevant class size. Thereafter at a set date PIMD will be able to let the system generate the allocation of venues to classes that have been booked. The product is used to target the current PIMD Admins, Lecturers, Course Coordinators and School Administrators. The product will maintain an ease-of-use interface to allow for scalability and traversal. 
 
 ## 1.3 Product Function
-
+Our product will have the main function of allocating venues to the bookings that have been made in the system. After a booking has been made by staff member it will be submitted to the system. Upon a predetermined date that has been decided, the system and PIMD will run the algorithm that will allow the system to allocate the venues to the bookings that have been made. Members of staff and PIMD are able to make edits to these bookings before the predetermined date, thereafter no changes may be made.
 
 ## 1.4 User Classes and Characteristics
 Our user class will be Lecturers, Course Coordinators, School Administrators and PIMD. PIMD will be the Super user and be the main focus as they are the major stakeholder.
