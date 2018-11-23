@@ -28,18 +28,20 @@ Our assumptions and dependencies include the fact that we will be receiving the 
 ***
 
 # 2 Intended User and User Goals
-## 2.1 Key High Level Goals and Problems
+Our intended users is PIMD, Lecturers, Staff Administrators and Staff Members. Members are able to interact with the system to allow for bookings to be made and changes to these bookings to be allowed. PIMD is able to manage bookings, set final date of allocation, report and send information of allocations of venues.
 
-## 2.2 User Level Goals
+## 2.1 User Level Goals
+As a member of Staff the ability to make bookings for classes and management of these classes.
+PIMD needs to be able to able to manage bookings and set the date for the allocations. To allocate the venues to bookings that have been made. Provide the allocated venues and confer the allocations to the various departments within the university.
 
-## 2.3 Environment
-
+## 2.2 Environment
 Either at home, work, or anywhere with online access.
 
 ***
 
 # 3 Constraints
 ## 3.1 Legal Issues
+Since all databases and information will be maintained internally by PIMD there should be no possible leak of data. Therefore we foresee no need of legality issues as all data is following the correct security protocols within departments therewith. 
 
 ## 3.2 Implementation and Software
 The software architecture that we decided to use for our system is the Layered architecture. A [Layered architecture](https://en.wikipedia.org/wiki/Multitier_architecture) also known as multitier architecture (often referred to as n-tier architecture) or multilayered architecture is a client–server architecture in which presentation, application processing, and data management functions are physically separated. The most widespread use of multitier architecture is the three-tier architecture. In terms of application we decided to implement our system using the languages JQuery, Javascript, MySQL, PHP, Bootstrap and we will be using Python for the optimization of venue allocation. The diagram below is the Architectural diagram of the Layered Architecture that we are using 
