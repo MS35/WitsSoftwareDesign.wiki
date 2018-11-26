@@ -57,6 +57,7 @@ performance of the server and internet connection.
 
 # 4 Pricing and Implementation Costs
 The possible costs that we may incur are:
+
 -A domain for the web-application.
 R197 once-off (.co.za)
 https://www.afrihost.com/site/product/domain registration
