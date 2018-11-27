@@ -47,6 +47,10 @@ Since all databases and information will be maintained internally by PIMD there 
 The software architecture that we decided to use for our system is the Layered architecture. A [Layered architecture](https://en.wikipedia.org/wiki/Multitier_architecture) also known as multitier architecture (often referred to as n-tier architecture) or multilayered architecture is a client–server architecture in which presentation, application processing, and data management functions are physically separated. The most widespread use of multitier architecture is the three-tier architecture. In terms of application we decided to implement our system using the languages JQuery, Javascript, MySQL, PHP, Bootstrap and we will be using Python for the optimization of venue allocation. The diagram below is the Architectural diagram of the Layered Architecture that we are using 
 ![WitsArchitecture (7).png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/WitsArchitecture%20(7).png)
 
+We are limited by our implementation time as we are students with our own time constraints.
+The user is constrained to using a supported browser in order to make use of our web-
+application.
+
 ***
 
 ## 3.3 Hardware
@@ -74,13 +78,15 @@ Subject to working hours and consulting rates of the development team.
 
 # 5 Quality
 ## 5.1 Correctness
-
+The Lecturer, Administrator will login into the system. Based on the classes that they are able to view, they are then able to make a booking request on the system and submit it. The system allows the submission of new bookings and edits of these bookings until predetermined deadline. This deadline is provided by PIMD. Upon reaching the deadline the system will then run the CVA algorithm to allocate the respective bookings to venues. PIMD is then able to provide this information to the respective departments. PIMD is also able to deal with Outliers that either do not meet requirements (eg: Class size to large) or classes that haven't been allocated, by running the algorithm again or contacting respective departments for edits of their bookings.
 
 ## 5.2 Reliability and Efficiency
 Because the CVA is a web-application, the reliability of the system is reliant on the performance 
 and response time of the server and internet connection.
 
 ## 5.3 Integrity
+Since the CVA generates the required venue allocation by making use of the data from various
+faculties databases, we need to ensure that these databases are secure to protect each faculties confidentiality.
 We should make use of SSL, TSL, and HTTPS to ensure security within our system's online
 connections and data communications.
 
@@ -97,12 +103,13 @@ granted they have good internet connection.
 ## 5.5 Maintainability, Flexibility and Reusability
 Throughout implementation, we will develop the back-end and front-end software in a logical
 and consistent way so that we may easily make software changes if needed and if a problem
-occurs, we may locate and x the issue easily. This also allows us to adequately reuse some
+occurs, we may locate and fix the issue easily. This also allows us to adequately reuse some
 parts of the software.
 
 ## 5.6 Testability
-To ensure that our system is implemented correctly, we will make use of interface, validation
-and database testing.
+To ensure that our system is implemented correctly we have utilised test driven development and continuous integration throughout the SDLC. As well we have made sure to also make use of interface, validation and database testing.
+
+Test Driven Development and Continuous Integration has been utilised complimentary to one another by the fact that we only provided resources or developed a component if we knew how it was to be tested. All of our documentation and code, with tests, have consistently been pushed and stored on our GIT repository. This means that every new component that was being made and added to GIT would be tested as whole and see of the system worked as a whole with each unit working with one another.
 
 Interface testing will be used to check that all UI components (such as buttons) work and
 trigger their respective processes such as passing data from the forms to the database, changing pages, etc.
@@ -111,6 +118,9 @@ Validation testing will be used to check and ensure that all data entered and pa
 the interface forms to the database is of correct data type and format.
 
 Database testing will be used to check and ensure that data is captured and stored correctly within their respective data stores and attributes. This also ensures that our Venue Allocation algorithm retrieves and makes use of correct data to provide an accurate allocation to a venue.
+
+Algorithm testing will be used to check and ensure that our Class Venue Allocation algorithm works
+and produces a correct allocation for venues that is also mapped-out for the user.
 
 ***
 
@@ -122,7 +132,12 @@ the application. We plan to ensure that our application has ease of navigation a
 interface that is both stylish and current.
 
 ## 6.2 Hardware Interfaces
+Due to the sheet scale of the project the need for dedicated devices and support hardware
+is not necessary at this point in time, but as the project evolves and user feedback is received it could call for the use of large scale severs with multiple threads to store all user information and allow for multiple user access at a single point in time.
 
 ## 6.3 Software Interfaces
+The software architecture that we decided to use for our system is the Layered architecture. In terms of application we decided to implement our system using the languages JQuery, Javascript, Bootstrap and we will be using Python for the optimization of venue allocation.
 
+Our database will be developed on a MySQL server as it works well with the framework and architecture
+as well as PHP, has a huge amount of functionality and allows for scalability and growth of the software if needed.
 ***
