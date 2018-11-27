@@ -228,7 +228,7 @@ Activity Diagram depicting the way a PIMD will view a venue allocation on the sy
 
 ## 8.5 Deployment Diagram
 
-![Deployment.png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Deployement%20Diagram.png)
+![Deployment.png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Deployment%20Diagram.png)
 
 ## 8.6 Sequence Diagram
 
