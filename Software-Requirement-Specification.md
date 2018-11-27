@@ -148,5 +148,24 @@ user authentication the system will require valid user login details,such as the
 
 ***
 
-# 
+# 8 Design and Domain Models (UML)
 
+For our system, Class Venue Allocation (CVA), we constructed the following models as we found these appropriate for the implementation of our web-application.
+
+- Entity-Relationship Diagram
+- Data Flow Diagram
+- CRC Cards
+- Class Diagram
+- Sequence Diagram
+- Use Case Diagram
+
+Only for the sake of producing a prototype of our system at this stage, we have decided to
+store the database internally for now since the LAMP server is unavailable due to external conflicts. 
+Our web-application thus stores the data internally in Visual Studio.
+
+## 8.1 Entity-Relationship Diagram
+
+The Entity-Relationship Diagram (ERD) were constructed according to
+the following business rules:
+
+![WitsArchitecture (7).png](https://github.com/MS35/WitsSoftwareDesign/blob/master/db/venue_allocations_db.png)
