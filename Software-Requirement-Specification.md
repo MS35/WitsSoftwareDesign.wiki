@@ -168,4 +168,4 @@ Our web-application thus stores the data internally in Visual Studio.
 The Entity-Relationship Diagram (ERD) were constructed according to
 the following business rules:
 
-![WitsArchitecture (7).png](https://github.com/MS35/WitsSoftwareDesign/blob/master/db/venue_allocations_db.png)
+![Entity-Relationship Diagram .png](https://github.com/MS35/WitsSoftwareDesign/blob/master/db/venue_allocations_db.png)
