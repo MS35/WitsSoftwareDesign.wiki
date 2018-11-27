@@ -222,7 +222,15 @@ Activity Diagram depicting the way a Lecturer/Course Admin will view a venue all
 
 Activity Diagram depicting the way a PIMD will view a venue allocation on the system.
 
-## 8.5 Sequence Diagram
+## 8.4 Component Diagram
+
+![Component Diagram.png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/CVA%20Component%20Diagram.png)
+
+## 8.5 Deployment Diagram
+
+![Deployment.png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Deployement%20Diagram.png)
+
+## 8.6 Sequence Diagram
 
 ![Lecturer-login .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Sequential%20Diagrams/Lecture%20and%20Course%20Admin%20login%20.png)
 
