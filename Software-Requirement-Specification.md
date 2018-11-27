@@ -170,7 +170,28 @@ the following business rules:
 
 ![Entity-Relationship Diagram .png](https://github.com/MS35/WitsSoftwareDesign/blob/master/db/venue_allocations_db.png)
 
-## 8.2 Sequence Diagram
+## 8.2 Use Case Diagram
+
+The use case diagram provides an overview of the set of use cases and the actors that interact
+with them.
+Our system has six actors: The Lecturer, The Course Admin, PIMD, Developer and two external actors, LDAP and LAMP server.
+The Developer is responsible for the maintenance of the system's functional processes as well
+as which Courses are added or removed from the system.
+The Lecturer and Course Admin will view available courses and make a booking for them respectively.
+The LDAP and LAMP server is will be external tools used to store data and where the system will be housed.
+
+![Use Case Diagram-Lecturer .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Use%20Case%20Diagrams/Create%20venue%20booking.png)
+
+...
+
+![Use Case Diagram-PIMD .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Use%20Case%20Diagrams/PIMD%20Admin%20Access.png)
+
+...
+
+![Use Case Diagram.png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/CVA%20Use%20Case%20Diagram.png)
+
+
+## 8.3 Sequence Diagram
 
 ![Lecturer-login .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Sequential%20Diagrams/Lecture%20and%20Course%20Admin%20login%20.png)
 
@@ -189,3 +210,5 @@ the following business rules:
 ...
 
 ![View personalised booking .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Sequential%20Diagrams/View%20personalised%20booking.png)
+
+## 
