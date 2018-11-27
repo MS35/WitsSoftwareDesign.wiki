@@ -169,3 +169,23 @@ The Entity-Relationship Diagram (ERD) were constructed according to
 the following business rules:
 
 ![Entity-Relationship Diagram .png](https://github.com/MS35/WitsSoftwareDesign/blob/master/db/venue_allocations_db.png)
+
+## 8.2 Sequence Diagram
+
+![Lecturer-login .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Sequential%20Diagrams/Lecture%20and%20Course%20Admin%20login%20.png)
+
+...
+
+![PIMD-Login .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Sequential%20Diagrams/PIMD%20Admin%20login%20.png)
+
+...
+
+![PIMD-View-Booking .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Sequential%20Diagrams/PIMD%20view%20bookings.png)
+
+...
+
+![Venue application .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Sequential%20Diagrams/Venue%20application.png)
+
+...
+
+![View personalised booking .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Sequential%20Diagrams/View%20personalised%20booking.png)
