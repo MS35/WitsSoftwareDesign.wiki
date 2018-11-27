@@ -51,8 +51,6 @@ We are limited by our implementation time as we are students with our own time c
 The user is constrained to using a supported browser in order to make use of our web-
 application.
 
-***
-
 ## 3.3 Hardware
 Since our system is an online web-application, it is constrained by the response time and
 performance of the server and internet connection.
@@ -140,4 +138,11 @@ The software architecture that we decided to use for our system is the Layered a
 
 Our database will be developed on a MySQL server as it works well with the framework and architecture
 as well as PHP, has a huge amount of functionality and allows for scalability and growth of the software if needed.
+
+***
+
+#7 Security Requirements
+This product has several security and privacy issues that must be addressed. Concerning
+user authentication the system will require valid user login details,such as they will require a unique user-name and password pair to ensure no cross contamination of private user information and to prevent access to the users sensitive and personal stored information, such as home or work address, email address, personal details and password. The developers will also have to provide guarantees to the faculties and PIMD that provide classified and valuable databases of their classes and venue information that no malicious user or third party will be able to obtain this data beyond the intended scope of the system.
+
 ***
