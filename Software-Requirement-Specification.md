@@ -153,11 +153,13 @@ user authentication the system will require valid user login details,such as the
 For our system, Class Venue Allocation (CVA), we constructed the following models as we found these appropriate for the implementation of our web-application.
 
 - Entity-Relationship Diagram
-- Data Flow Diagram
+- Use Case Diagram
+- Activity Diagram
+- Sequence Diagram
+
+- Data Flow/Activity Diagram
 - CRC Cards
 - Class Diagram
-- Sequence Diagram
-- Use Case Diagram
 
 Only for the sake of producing a prototype of our system at this stage, we have decided to
 store the database internally for now since the LAMP server is unavailable due to external conflicts. 
@@ -182,16 +184,47 @@ The LDAP and LAMP server is will be external tools used to store data and where 
 
 ![Use Case Diagram-Lecturer .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Use%20Case%20Diagrams/Create%20venue%20booking.png)
 
-...
+Use Case Diagram for Lecturer/Course Admin
 
 ![Use Case Diagram-PIMD .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Use%20Case%20Diagrams/PIMD%20Admin%20Access.png)
 
-...
+Use Case Diagram for PIMD
 
 ![Use Case Diagram.png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/CVA%20Use%20Case%20Diagram.png)
 
+Use Case Diagram for System
 
-## 8.3 Sequence Diagram
+## 8.3 Data Flow/Activity Diagram
+
+In the system the before a user is able to do their respective duties they first need to be autheticated, thereafter depending on their respective roles will be given the rights.
+A lecturer and Course Admin will be able to make bookings for courses and edit these bookings before the deadline date. Thereafter they will be able to see the venue allocations that the system has generated after the deadline has been reached.
+PIMD will be able to view bookings, edit these bookings, run the venue allocation algorithm as well view these allocations thereafter.
+
+![Login.png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Activity%20Diagrams/Login.png)
+
+Activity Diagram to see how a user logs into the system and if authenticated redirected to their respective homepage.
+
+![Make Booking.png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Activity%20Diagrams/Make%20Venue%20Booking.png)
+
+Activity Diagram depicting the way a Lecturer/Course Admin will make a booking on the system.
+
+![View Booking.png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Activity%20Diagrams/Lecturer-Admin%20Bookings%20Viewing.png)
+
+Activity Diagram depicting the way a Lecturer/Course Admin will view a booking on the system.
+
+![View Booking1.png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Activity%20Diagrams/PIMD%20View%20Bookings.png)
+
+Activity Diagram depicting the way a PIMD will view a booking on the system.
+
+![View Allocation.png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Activity%20Diagrams/Lecturer-Admin%20Venue%20Allocations%20Viewing.png)
+
+Activity Diagram depicting the way a Lecturer/Course Admin will view a venue allocation on the system.
+
+![View Allocation1.png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Activity%20Diagrams/PIMD%20Venue%20Allocations%20Viewing.png)
+
+Activity Diagram depicting the way a PIMD will view a venue allocation on the system.
+
+## 8. Sequence Diagram
 
 ![Lecturer-login .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Sequential%20Diagrams/Lecture%20and%20Course%20Admin%20login%20.png)
 
