@@ -154,12 +154,10 @@ For our system, Class Venue Allocation (CVA), we constructed the following model
 
 - Entity-Relationship Diagram
 - Use Case Diagram
-- Activity Diagram
-- Sequence Diagram
-
 - Data Flow/Activity Diagram
-- CRC Cards
-- Class Diagram
+- Component Diagram
+- Deployment Diagram
+- Sequence Diagram
 
 Only for the sake of producing a prototype of our system at this stage, we have decided to
 store the database internally for now since the LAMP server is unavailable due to external conflicts. 
@@ -224,7 +222,7 @@ Activity Diagram depicting the way a Lecturer/Course Admin will view a venue all
 
 Activity Diagram depicting the way a PIMD will view a venue allocation on the system.
 
-## 8. Sequence Diagram
+## 8.5 Sequence Diagram
 
 ![Lecturer-login .png](https://github.com/MS35/WitsSoftwareDesign/blob/doc/WitsSoftwareDesign-doc/Sequential%20Diagrams/Lecture%20and%20Course%20Admin%20login%20.png)
 
