@@ -142,6 +142,7 @@ as well as PHP, has a huge amount of functionality and allows for scalability an
 ***
 
 #7 Security Requirements
+
 This product has several security and privacy issues that must be addressed. Concerning
 user authentication the system will require valid user login details,such as they will require a unique user-name and password pair to ensure no cross contamination of private user information and to prevent access to the users sensitive and personal stored information, such as home or work address, email address, personal details and password. The developers will also have to provide guarantees to the faculties and PIMD that provide classified and valuable databases of their classes and venue information that no malicious user or third party will be able to obtain this data beyond the intended scope of the system.
 
